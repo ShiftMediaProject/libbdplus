@@ -3,6 +3,9 @@ ShiftMediaProject libbdplus
 [![GitHub issues](https://img.shields.io/github/issues/ShiftMediaProject/libbdplus.svg)](https://github.com/ShiftMediaProject/libbdplus/issues)
 [![license](https://img.shields.io/github/license/ShiftMediaProject/libbdplus.svg)](https://github.com/ShiftMediaProject/libbdplus)
 [![donate](https://img.shields.io/badge/donate-link-brightgreen.svg)](https://shiftmediaproject.github.io/8-donate/)
+
+Due to limited time and resources this project is no longer maintained and is provided as an archive only reference.
+
 ## ShiftMediaProject
 
 Shift Media Project aims to provide native Windows development libraries for libbdplus and associated dependencies to support simpler creation and debugging of rich media content directly within Visual Studio. [https://shiftmediaproject.github.io/](https://shiftmediaproject.github.io/)
